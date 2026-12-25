@@ -14,11 +14,11 @@ print("""
   E seja feito, sim, {vossa chave}
   Assim no if{} como no else{}
   O for (nosso; de cada dia; nos dai hoje++)
-  Debugai como Tomass
+  Debugai as nossas senteças
   Assim como nós colocamos o ponto e a vírgula esquecidos;
   E não nos deixeis errar indentação
   Mas livrai-nos das funções recursivas
-  Um main()
+  A main()
 """)
 
 print("""
